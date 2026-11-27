@@ -18,7 +18,7 @@ export const workerConfig = {
   price: '$0.003',
   amount: '3000', // $0.003 in USDC (6 decimals)
   usdcAddress: '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913', // USDC on Base
-  facilitatorUrl: 'https://api.circle.com/v1/facilitator/x402',
+  facilitatorUrl: 'https://facilitator.payai.network',
   cacheTtlMs: 600000, // 10 minutes
   publicBaseUrl: 'https://web-tools-api.kamajaya-agents.workers.dev',
 };

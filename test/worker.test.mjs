@@ -362,7 +362,7 @@ describe('config sanity', () => {
       sellerAddress: SELLER,
       usdcAddress: USDC_BASE,
       network: 'eip155:8453',
-      facilitatorUrl: 'https://api.circle.com/v1/facilitator/x402',
+      facilitatorUrl: 'https://facilitator.payai.network',
       price: PRICE,
       amount: AMOUNT,
     });
